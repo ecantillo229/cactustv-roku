@@ -1,7 +1,14 @@
 {
-  "versionCode": 30,
-  "versionName": "2.1",
+  "versionCode": 32,
+  "versionName": "2.1.2",
   "history": [
+    {
+      "versionCode": 32,
+      "versionName": "2.1.2",
+      "changes": [
+        "Ya está disponible CactusNet 2.1.2."
+      ]
+    },
     {
       "versionCode": 30,
       "versionName": "2.1",
